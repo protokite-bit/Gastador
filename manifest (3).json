@@ -1,0 +1,12 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Gastos",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Gastos",
+  "start_url": "https://prismatic-pothos-93d598.netlify.app/",
+  "theme_color": "#ffffff",
+  "description": "Trace your spendings."
+}
